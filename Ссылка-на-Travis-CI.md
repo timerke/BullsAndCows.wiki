@@ -1,1 +1,1 @@
-[![Build Status](https://travis-ci.com/timerke/BullsAndCows.svg?branch=master)](https://travis-ci.com/timerke/BullsAndCows)
+https://travis-ci.com/github/timerke/BullsAndCows
